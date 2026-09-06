@@ -1,10 +1,35 @@
+# Gradle build outputs & cache
 .gradle/
 build/
+out/
+
+# Class & archive files (preserve Gradle wrapper jar)
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+!gradle-wrapper.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Log files
+*.log
+
+# IntelliJ IDEA / JetBrains
 .idea/
 *.iml
-out/
-*.class
-*.log
-*.jar
-!gradle-wrapper.jar
+*.iws
+*.ipr
+
+# Eclipse & VS Code
+.classpath
+.project
+.settings/
+.vscode/
+
+# Operating System files
 .DS_Store
+Thumbs.db
